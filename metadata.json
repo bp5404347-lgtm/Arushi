@@ -1,0 +1,6 @@
+{
+  "name": "Arushi AI Assistant",
+  "description": "Multilingual AI voice and action assistant natively supporting Hindi, English, Hinglish, Marathi, app launching, and calling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
